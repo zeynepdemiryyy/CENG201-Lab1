@@ -3,7 +3,7 @@ import game.inventory.*;
 /**
  * Demonstrates inventory management, sales, listing, and package-level auditing.
  *
- * Name: SAFİYE ZEYNEP DEMİRYÜLEK
+ * Name: ZEYNEP DEMİRYÜLEK
  * Student ID: 240440010
  * Date: 5/10/2026
  */
