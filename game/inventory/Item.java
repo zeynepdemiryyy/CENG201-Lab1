@@ -3,7 +3,7 @@ package game.inventory;
 /**
  * Represents a game item held in an inventory.
  *
- * Name: SAFİYE ZEYNEP DEMİRYÜLEK
+ * Name:ZEYNEP DEMİRYÜLEK
  * Student ID: 240440010
  * Date: 5/10/2026
  */
