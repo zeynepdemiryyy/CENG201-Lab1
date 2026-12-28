@@ -2,7 +2,7 @@
 
 **Name:** SAFİYE ZEYNEP DEMİRYÜLEK  
 **Student ID:** 240440010  
-**Date:** 28/12/2026
+**Date:** 5/10/2026
 
 ## Project structure
 
@@ -101,7 +101,7 @@ git init
 git checkout -b main
 git add .
 git commit -m "feat: implement CENG 201 Lab 1 exercises"
-git remote add origin https://github.com/USERNAME/REPOSITORY.git
+git remote add origin https://github.com/zeynepdemiryyy/ceng201_lab1.git
 git push -u origin main
 ```
 
