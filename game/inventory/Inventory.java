@@ -3,7 +3,7 @@ package game.inventory;
 /**
  * Stores up to ten game items and provides inventory/audit operations.
  *
- * Name: SAFİYE ZEYNEP DEMİRYÜLEK
+ * Name:ZEYNEP DEMİRYÜLEK
  * Student ID: 240440010
  * Date: 5/10/2026
  */
