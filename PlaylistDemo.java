@@ -1,7 +1,7 @@
 /**
  * Demonstrates Track constructors, getters, formatting, and validation.
  *
- * Name: SAFİYE ZEYNEP DEMİRYÜLEK
+ * Name: ZEYNEP DEMİRYÜLEK
  * Student ID: 240440010
  * Date: 5/10/2026
  */
