@@ -5,7 +5,7 @@ import game.inventory.*;
  *
  * Name: SAFİYE ZEYNEP DEMİRYÜLEK
  * Student ID: 240440010
- * Date: 28/12/2026
+ * Date: 5/10/2026
  */
 public class GameShop {
     public static void main(String[] args) {
