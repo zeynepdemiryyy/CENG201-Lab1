@@ -1,6 +1,6 @@
 # CENG 201 - Lab 1
 
-**Name:** SAFİYE ZEYNEP DEMİRYÜLEK  
+**Name:** ZEYNEP DEMİRYÜLEK  
 **Student ID:** 240440010  
 **Date:** 5/10/2026
 
